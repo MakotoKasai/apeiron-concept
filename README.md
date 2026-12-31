@@ -18,6 +18,7 @@ apeiron は、写真作品ができるまでの思考や迷い、選択を記録
 | [写真のセレクトで守りたい要件](requirements/first-workflow.md) | 決定した要件、操作例の提案、未決事項 |
 | [開発の進め方](development/workflow.md) | 設計、レビュー、実装の分担 |
 | [AI 協働規約](development/ai-collaboration.md) | 実装の裁量、相互レビュー、意思決定、引き継ぎ、制作素材の利用、検証結果の報告 |
+| [データ互換性規約](development/data-compatibility.md) | 保存形式、識別子、日時、Markdown の互換性、外部編集と再構築 |
 | [本体の開発運用規約](development/operations.md) | 本体の初期設定、課題管理、AI の操作権限、レビューとマージ |
 | [変更手順](CONTRIBUTING.md) | GitHub Flow と PR の書き方 |
 | [ChatGPT・Claude 共通作業ルール](AGENTS.md) | 仕様の確認、公開範囲、レビューと引き継ぎ |
