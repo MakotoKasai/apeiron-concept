@@ -11,6 +11,7 @@ apeiron は、写真作品ができるまでの思考や迷い、選択を記録
 | [apeiron log のステートメント](concept/statement.md) | 決定｜制作思想 |
 | [写真作品の制作フロー](research/photography-workflow.md) | 作者の制作実態と、今後残したい記録 |
 | [理想の制作フロー（To-Be）](research/photography-workflow-to-be.md) | 提案｜記録を写真制作、調査、執筆に生かす |
+| [写真制作のギャップ分析](research/photography-gap-analysis.md) | 現在の困り具合、今後の必要性、初版の検証案 |
 | [初版で試したい制作の流れ](requirements/first-workflow.md) | 決定した要件、操作例の提案、未決事項 |
 | [開発の進め方](development/workflow.md) | 設計、レビュー、実装の分担 |
 | [変更手順](CONTRIBUTING.md) | GitHub Flow と PR の書き方 |
