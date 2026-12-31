@@ -4,27 +4,10 @@
 
 | 作者確認日 | 判断 | 理由 | 詳細 |
 | --- | --- | --- | --- |
-| 2026-12-31 | 本体の main への直接プッシュ、強制プッシュ、ブランチ削除を禁止する | レビューを経た履歴を保護する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体のローカルコミットは AI が自律的に行い、プッシュと PR 作成は作者の指示に従う | 変更を細かく記録し、公開の時期は作者が決める | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 作者が採用を決めた事項は AI が本体の Issue に登録できる | 採用した課題の登録を毎回依頼する手間を省く | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の main の不具合修正をほかの開発より優先する | 制作に使える状態を早期に回復する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体は実装開始時に Draft PR を開き、実装完了後にレビューを依頼する | 作業途中の確認と完成後のレビューを区別する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の全 PR を作業担当とは別の AI がレビューする | 軽微な変更も別の視点で確認する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 指摘を Critical・Major・Minor・Suggestion に分類する | マージ前に必ず解消する問題を明確にする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体のマージには自動テスト成功、AI レビュー完了、作者確認を必須とする | main の品質と作者の最終判断を守る | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 未解決の改善提案は作者が後日対応を決めたものだけ Issue に登録する | 採用した改善を追跡できるようにする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の Issue に種類・優先度・状態・対象機能のラベルを使う | 課題を目的別に絞り込めるようにする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 開発版を含む各バージョンに Milestone を作成する | 版ごとの対応範囲と残作業を把握する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 当面は Issue と Milestone で管理し、GitHub Projects は必要時に検討する | 進捗管理の重複を避ける | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の Issue と PR に用途別テンプレートを用意する | 実装とレビューで必要な情報を共有する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体のブランチ名は種類・Issue 番号・短い説明で構成し、Issue がなければ番号を省く | 作業と課題の対応を追いやすくする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体のコミットに 11 種類を採用する | 変更の目的を共通の分類で記録する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 変更を伴う Issue と PR は 1 対 1 とする。軽微な修正は従来どおり PR のみでもよい | 課題ごとに実装とレビューを追えるようにする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の main は常にビルド・起動ができ、既存機能が動作する状態を保つ | 開発中も制作に使える状態を維持する | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体にも GitHub Flow を採用する | 資料と本体で作業開始からレビューまでの流れをそろえる | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 機能追加・不具合・検討事項は Issue、軽微な修正は PR のみでよい | 引き継ぐ課題を残し、軽微な修正の手間を抑える | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体は Conventional Commits 形式で説明を日本語で書く | 変更の種類と内容を履歴から読み取れるようにする | [開発運用規約](development/operations.md) |
-| 2026-12-31 | 本体の PR は作者が Merge commit 方式でマージする | 個別の修正とレビュー後の変更を履歴に残す | [開発運用規約](development/operations.md) |
+| 2026-12-31 | 本体の初期設定と GitHub Flow、コミット、作業手順を定める | 最初の PR からビルドと検証を行い、変更履歴を追えるようにする | [運用の流れ](development/operations.md) |
+| 2026-12-31 | 作者の実装依頼ごとに AI の操作を一括許可し、マージは作者に限定する | 修正のたびに作業が止まることを避け、公開範囲を管理する | [AI の権限](development/operations.md) |
+| 2026-12-31 | 全 PR で自動テスト成功、別の AI のレビュー完了、作者確認を求める | 緊急時も main と制作記録を守る | [レビューとマージ](development/operations.md) |
+| 2026-12-31 | 再現済みの不具合は AI が登録して報告し、改善・検討は作者の了承後に登録する | 課題の取りこぼしを防ぎ、対応版と優先度を共有する | [課題管理](development/operations.md) |
 | 2026-12-31 | 初版の動作と試験を確定し、全 13 試験合格と作者確認で正式版とする | 実装と完成判定の基準をそろえる | [PR #5 の作者回答](https://github.com/MakotoKasai/apeiron-concept/pull/5#issuecomment-8250317060) |
 | 2026-12-31 | 初版は RAW のみ扱い、将来は同名の JPEG も一枚の写真にまとめる | 現像後も写真との関連を保つ | [初版の範囲](requirements/v1.md) |
 | 2026-12-31 | 検索には現在のメモ本文を使い、削除後も引用文と削除済みの表示を残す | 現在の記録と引用時点の文章を区別する | [完成条件](requirements/v1.md) |
