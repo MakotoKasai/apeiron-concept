@@ -82,7 +82,7 @@ SD カードから Photo Mechanic で PC に取り込み、管理する。後か
 
 作者が iPhone の「ショートカット」で、思いついたときに短いメモを残す仕組みを作成した。入力を始める前に日時を取得し、本文とともに 1 件ずつ Markdown ファイルにして iCloud Drive の `apeiron/memo/` に保存する。作者は手軽なメモにはこの方法で十分と感じている。
 
-[追加の試作記録](https://github.com/MakotoKasai/apeiron-concept/pull/4#issuecomment-8248418200)では、カメラの時計を補正した後、4 組でメモと写真の時刻差が約 3 分以内に収まった。PC への自動同期や通常の撮影枚数での特定は未検証。Windows での検証方法は [Ver.1.0.0 の要件・完成条件](../requirements/v1.md) にまとめる。
+[追加の試作記録](https://github.com/MakotoKasai/apeiron-concept/pull/4#issuecomment-8248418200)では、カメラの時計を補正した後、4 組でメモと写真の時刻差が約 3 分以内に収まった。PC への自動同期や通常の撮影枚数での特定は未検証。Windows での検証方法は [Ver.1.0.0.0 の要件・完成条件](../requirements/v1.md) にまとめる。
 
 ### 提案｜次の撮影で時刻を手がかりに写真を探す
 
