@@ -4,7 +4,11 @@
 
 | 作者確認日 | 判断 | 理由 | 詳細 |
 | --- | --- | --- | --- |
-| 2027-01-01 | 初版は Windows 11 24H2 以降に対応する。更新確認は公開版一覧を取得し、使用中の版と制作情報を送らず端末で比較する | 検証環境を明確にし、通信内容を抑える | [初版要件](requirements/v1.md)・[リリース規約](development/release-policy.md) |
+| 2027-01-01 | 写真・撮影メモ・Markdown ノートの 3 画面を共通の簡易デザインと SQLite で試作する。候補別のコードと共通試験を同じリポジトリで管理し、機能追加・画像処理の交換・依存更新と切り戻し・作者によるコード確認を両案で実施する | 技術の差と作者が保守する際の負担を同じ条件で比較する | [プロトタイプ実装仕様書](development/prototype-spec.md) |
+| 2027-01-01 | Avalonia と Tauri 2 ＋ React の 2 案を試作する。本体は新規開発とし、apeiron-lite は参考に限る。Claude が実装を主担当し、作者もコードを読んで修正できる構成を重視する | 変更の影響範囲と長期の維持負担を比較して選ぶ | [技術候補の一次比較](development/technology-selection.md) |
+| 2027-01-01 | Windows 11 25H2 以降を最低条件とし、公開の試作専用リポジトリで必須 7 条件、6 段階の採点、同点扱いの範囲、負担を抑えた実機計測を適用する | 比較の公平性と試作の再現性を保つ | [技術選定基準](development/remaining-guidelines.md)・[PR #11 再レビュー](https://github.com/MakotoKasai/apeiron-concept/pull/11#issuecomment-8273137205) |
+| 2027-01-01 | 復旧保留による更新停止は形式変更時に限定する。撮影メモは写真の所属 Project の送信禁止も継承し、個別にローカル解析を禁止できる。自動表示する画像はローカルの掲載用画像に限る | 更新の誤停止や意図しない解析・通信を防ぐ | [保護規約](development/data-protection.md)・[更新手順](development/release-policy.md) |
+| 2027-01-01 | 最低対応版を当初の 24H2 から上記の 25H2 に変更した。更新確認は公開版一覧を取得し、使用中の版と制作情報を送らず端末で比較する | 検証環境を明確にし、通信内容を抑える | [初版要件](requirements/v1.md)・[リリース規約](development/release-policy.md) |
 | 2027-01-01 | 2 候補程度を試作し、入力・写真切り替えの応答目標と 7 項目 100 点の配分で比較する。必須条件を満たさない候補は選ばない | 実機での操作感と長期保守の両面から作者が選べるようにする | [技術選定の比較基準](development/remaining-guidelines.md) |
 | 2027-01-01 | ノート表示時の外部取得とスクリプトを禁止する。制御できない部品の通信は説明する。初版は更新確認の直近の日時・結果だけを表示する | 閲覧だけで起きる通信を抑える | [PR #11 作者回答](https://github.com/MakotoKasai/apeiron-concept/pull/11#issuecomment-8272745090)・[データ保護](development/data-protection.md) |
 | 2027-01-01 | 一つの作業環境から複数の撮影フォルダを参照し、初版では一つずつ検索する。再生成可能なキャッシュを控えから除く。撮影メモは個別の送信禁止と関連写真の禁止の両方を適用する | 初版の処理範囲を明確にし、不要な複製と送信を防ぐ | [レビュー](https://github.com/MakotoKasai/apeiron-concept/pull/11#issuecomment-8272722844)・[データ保護](development/data-protection.md) |

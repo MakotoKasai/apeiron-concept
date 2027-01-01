@@ -18,6 +18,8 @@ apeiron は、写真作品ができるまでの思考や迷い、選択を記録
 | [性能要件と動作環境](requirements/performance.md) | 対象 OS、評価規模、複数フォルダとアーカイブの方針 |
 | [写真のセレクトで守りたい要件](requirements/first-workflow.md) | 決定した要件、操作例の提案、未決事項 |
 | [開発の進め方](development/workflow.md) | 設計、レビュー、実装の分担 |
+| [技術候補の一次比較](development/technology-selection.md) | 試作する 2 案と保守性の比較方法 |
+| [技術選定用プロトタイプ実装仕様書](development/prototype-spec.md) | Claude 向けの実装範囲、共通試験、計測、返却物 |
 | [技術選定の比較基準と残りの設計課題](development/remaining-guidelines.md) | 試作範囲・評価配分の決定と検討順の提案 |
 | [AI 協働規約](development/ai-collaboration.md) | 実装の裁量、相互レビュー、意思決定、引き継ぎ、制作素材の利用、検証結果の報告 |
 | [データ互換性規約](development/data-compatibility.md) | 保存形式、識別子、日時、Markdown の互換性、外部編集と再構築 |
@@ -32,7 +34,7 @@ apeiron は、写真作品ができるまでの思考や迷い、選択を記録
 
 **メモ** は、日常の気付きや撮影時の判断をその場で短く残す記録です。**制作ノート** は写真作品のテーマやセレクトの判断を残す場所です。**apeiron log** はソフトウェア自体の制作過程を記録します。採用した判断と理由は[意思決定一覧](DECISIONS.md)からたどれます。
 
-**未決**　本体の開発先と、試作 apeiron-lite のコードをどこまで引き継ぐかは、今後の設計で決めます。
+**決定**　本体は新規開発とし、apeiron-lite は参考資料として扱います。[2 案の試作](development/technology-selection.md)を比較して採用技術を決めます。本体リポジトリの開設先は未決です。
 
 ## レビューする方へ
 
