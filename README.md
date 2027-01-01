@@ -18,7 +18,7 @@ apeiron は、写真作品ができるまでの思考や迷い、選択を記録
 | [性能要件と動作環境](requirements/performance.md) | 対象 OS、評価規模、複数フォルダとアーカイブの方針 |
 | [写真のセレクトで守りたい要件](requirements/first-workflow.md) | 決定した要件、操作例の提案、未決事項 |
 | [開発の進め方](development/workflow.md) | 設計、レビュー、実装の分担 |
-| [残りの規約と設計の検討順](development/remaining-guidelines.md) | 提案｜技術選定の前後に決めること、既存規約との分担 |
+| [技術選定の比較基準と残りの設計課題](development/remaining-guidelines.md) | 試作範囲・評価配分の決定と検討順の提案 |
 | [AI 協働規約](development/ai-collaboration.md) | 実装の裁量、相互レビュー、意思決定、引き継ぎ、制作素材の利用、検証結果の報告 |
 | [データ互換性規約](development/data-compatibility.md) | 保存形式、識別子、日時、Markdown の互換性、外部編集と再構築 |
 | [データ保護規約](development/data-protection.md) | 日常のバックアップ、復元、障害時の対応、診断情報 |
