@@ -4,6 +4,7 @@
 
 | 作者確認日 | 判断 | 理由 | 詳細 |
 | --- | --- | --- | --- |
+| 2027-01-01 | B04・B05 の測定回数を固定し、応答目標は同一条件の再表示全試行で判定する。共通部分で確定したキャッシュ・入力確認・試験手順を採用する | 両候補の比較で条件差や欠測を見落とさないため | [比較基準](development/remaining-guidelines.md)・[実装仕様書](development/prototype-spec.md)・[試作 PR #2](https://github.com/MakotoKasai/apeiron-prototype/pull/2) |
 | 2027-01-01 | 試作の保護範囲と測定条件を統一し、無料部品の選定を試作に限り Claude に委ねる。試作は Apache License 2.0 とし、4 本の PR に分ける | 実装者の推測による条件差を減らし、作者の実機測定負担を抑える | [実装仕様書](development/prototype-spec.md)・[PR #12](https://github.com/MakotoKasai/apeiron-concept/pull/12) |
 | 2027-01-01 | 写真・撮影メモ・Markdown ノートの 3 画面を共通の簡易デザインと SQLite で試作する。候補別のコードと共通試験を同じリポジトリで管理し、機能追加・画像処理の交換・依存更新と切り戻し・作者によるコード確認を両案で実施する | 技術の差と作者が保守する際の負担を同じ条件で比較する | [プロトタイプ実装仕様書](development/prototype-spec.md) |
 | 2027-01-01 | Avalonia と Tauri 2 ＋ React の 2 案を試作する。本体は新規開発とし、apeiron-lite は参考に限る。Claude が実装を主担当し、作者もコードを読んで修正できる構成を重視する | 変更の影響範囲と長期の維持負担を比較して選ぶ | [技術候補の一次比較](development/technology-selection.md) |
