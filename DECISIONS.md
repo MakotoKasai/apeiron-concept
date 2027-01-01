@@ -4,6 +4,8 @@
 
 | 作者確認日 | 判断 | 理由 | 詳細 |
 | --- | --- | --- | --- |
+| 2027-01-02 | K01〜K05 を両案で比較する。横のプレビューを必須とし、編集欄内の表示も範囲を絞って試す。配点・初版要件は維持する | 写真とノートを参照して執筆する際の使い勝手と将来の拡張負担を確かめる | [試作手順](development/prototype-spec.md)・[PR #14 作者回答](https://github.com/MakotoKasai/apeiron-concept/pull/14#issuecomment-8284249653) |
+| 2027-01-02 | 技術選定後にアーキテクチャなど 5 規約を検討する | 採用技術に合わせて長期保守と AI 協働の方法を決める | [残りの設計課題](development/remaining-guidelines.md) |
 | 2027-01-01 | 日本語入力は標準条件で全 4 条件の達成を求める。記録漏れは回単位で再測定し、外乱時は客観的根拠を残す。保存競合時は別名で保護し、共通修正を独立した PR で先に行う | 比較条件のばらつきと記録の消失を防ぐ | [判定・再測定](development/remaining-guidelines.md)・[試作手順](development/prototype-spec.md)・[PR #13 作者回答](https://github.com/MakotoKasai/apeiron-concept/pull/13#issuecomment-8275105432) |
 | 2027-01-01 | B04・B05 の測定回数を固定し、応答目標は同一条件の再表示全試行で判定する。共通部分で確定したキャッシュ・入力確認・試験手順を採用する | 両候補の比較で条件差や欠測を見落とさないため | [比較基準](development/remaining-guidelines.md)・[実装仕様書](development/prototype-spec.md)・[試作 PR #2](https://github.com/MakotoKasai/apeiron-prototype/pull/2) |
 | 2027-01-01 | 試作の保護範囲と測定条件を統一し、無料部品の選定を試作に限り Claude に委ねる。試作は Apache License 2.0 とし、4 本の PR に分ける | 実装者の推測による条件差を減らし、作者の実機測定負担を抑える | [実装仕様書](development/prototype-spec.md)・[PR #12](https://github.com/MakotoKasai/apeiron-concept/pull/12) |
